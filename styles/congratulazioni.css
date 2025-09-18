@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+    background-color: #e8f6fa;
+    color: #024059;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.contenitore {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+    padding: 40px 20px;
+    max-width: 800px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.orsetto {
+    width: 200px;
+    height: auto;
+}
+
+.messaggio {
+    font-size: 22px;
+    background-color: #d0fdf1;
+    padding: 20px 30px;
+    border-radius: 18px;
+    line-height: 1.6;
+    max-width: 600px;
+    font-weight: bold;
+    color: #024059;
+}
+
+.avanti {
+    background-color: #5cc2df;
+    color: white;
+    font-size: 20px;
+    padding: 12px 36px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.avanti:hover {
+    background-color: #3fb0c7;
+    transform: scale(1.05);
+}

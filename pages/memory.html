@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>3. Memory</title>
+  <link rel="stylesheet" href="../styles/memory.css" />
+</head>
+<body>
+
+<header>
+  <div class="logo" onclick="window.location.href='home.html'">Cartoon Learning</div>
+  <div class="sessione">Sessione #1</div>
+</header>
+
+<div class="titolo-attivita-top">
+  3. Memory
+</div>
+
+<main class="contenuto">
+  <div class="domanda-box">
+    Abbina le espressioni alle emozioni!
+  </div>
+
+  <div class="punteggio" id="punteggio">Tentativi: 0</div>
+
+  <div class="memory-grid" id="memory-grid">
+    <!-- Carte generate via JS -->
+  </div>
+
+  <div class="completato nascosto" id="completato">
+    <img src="../img/JJ-right.png" alt="JJ felice" class="jj-vertical"/>
+    <div class="balloon grande center">
+      🎉 Bravo! Hai completato il memory in <span id="tentativi-finali"></span> tentativi!
+    </div>
+    <button class="prosegui" onclick="fine()">Avanti</button>
+  </div>
+</main>
+
+<script src="../js/memory.js"></script>
+</body>
+</html>

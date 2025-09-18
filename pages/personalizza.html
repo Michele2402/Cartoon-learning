@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Personalizza sessione</title>
+  <link rel="stylesheet" href="../styles/personalizza.css">
+  <script src="../js/home.js"></script>
+</head>
+<body>
+<header>
+  <div class="logo" onclick="window.location.href='home.html'">Cartoon Learning</div>
+  <div class="adult-section">
+    <select>
+      <option value="home.html">Home</option>
+      <option value="cronologia.html">Cronologia sessioni</option>
+      <option value="report.html">Report settimanale</option>
+      <option selected value="personalizza.html">Personalizza sessione</option>
+    </select>
+  </div>
+</header>
+
+<main>
+  <div class="toggle-container">
+    <button id="toggle" class="toggle automatico">Automatica</button>
+  </div>
+
+  <div class="layout">
+    <div class="session-area">
+      <h3>Area sessione</h3>
+      <p>(Trascina qui le attività da svolgere nella prossima sessione)</p>
+    </div>
+
+    <div class="attivita-disponibili">
+      <h3>Attività disponibili</h3>
+      <ul>
+        <li draggable="true">😀 Riconosci l'emozione</li>
+        <li draggable="true">🤔 Reagisci alla situazione</li>
+        <li draggable="true">🃏 Memory</li>
+        <li draggable="true">🎵 Indovina il suono</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="azioni">
+    <button class="conferma">Conferma sessione</button>
+    <button class="ripristina">Ripristina automatica</button>
+  </div>
+</main>
+
+<script>
+  const toggle = document.getElementById("toggle");
+  toggle.addEventListener("click", () => {
+    if (toggle.classList.contains("automatico")) {
+      toggle.classList.remove("automatico");
+      toggle.classList.add("manuale");
+      toggle.textContent = "Manuale";
+    } else {
+      toggle.classList.remove("manuale");
+      toggle.classList.add("automatico");
+      toggle.textContent = "Automatica";
+    }
+  });
+</script>
+</body>
+</html>

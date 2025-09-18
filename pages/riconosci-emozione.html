@@ -14,7 +14,7 @@
 </header>
 
 <div class="titolo-attivita-top">
-  Riconosci l’emozione
+  1. Riconosci l’emozione
 </div>
 
 <main class="contenuto">
@@ -39,9 +39,10 @@
 
 <script>
   function vaiAllaPagina(pagina) {
-    console.log("ciao")
-    console.log(pagina);
-    if (pagina) window.location.href = pagina;
+    if (pagina) {
+      localStorage.setItem("attivita", '1');
+      window.location.href = pagina;
+    }
   }
 </script>
 </body>

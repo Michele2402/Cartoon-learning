@@ -17,6 +17,7 @@ header {
   font-size: 26px;
   font-weight: bold;
   color: white;
+  cursor: pointer;
 }
 
 .titolo-attivita {

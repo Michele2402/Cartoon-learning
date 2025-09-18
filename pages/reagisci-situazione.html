@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>2. Reagisci alla situazione</title>
+  <link rel="stylesheet" href="../styles/attivita.css" />
+</head>
+<body>
+
+<header>
+  <div class="logo" onclick="vaiAllaPagina('home.html')">Cartoon Learning</div>
+  <div class="sessione">Sessione #1</div>
+</header>
+
+<div class="titolo-attivita-top">
+  2. Reagisci alla situazione
+</div>
+
+<main class="contenuto">
+  <div class="colonna-sinistra">
+    <div class="avatar-grande">
+      <img src="../img/escluso.png" alt="Avatar bambino che riceve un regalo" />
+    </div>
+  </div>
+
+  <div class="colonna-destra">
+    <div class="domanda-box">
+      Cosa potresti fare in questa situazione?
+    </div>
+    <div class="risposte">
+      <button onclick="vaiAllaPagina('congratulazioni.html')">A) Chiedere di partecipare</button>
+      <button onclick="vaiAllaPagina('spiegazione.html')">B) Piangere e restare solo</button>
+      <button onclick="vaiAllaPagina('spiegazione.html')">C) Gridare agli altri</button>
+      <button onclick="vaiAllaPagina('spiegazione.html')">D) Andare via</button>
+    </div>
+  </div>
+</main>
+
+<script>
+  function vaiAllaPagina(pagina) {
+    if (pagina) {
+      localStorage.setItem("attivita", '2');
+      window.location.href = pagina;
+    }
+  }
+</script>
+</body>
+
+</html>

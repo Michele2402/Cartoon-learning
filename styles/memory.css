@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  background-color: #e8f6fa;
+  color: #024059;
+}
+
+header {
+  background-color: #66c2d7;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+}
+
+.sessione {
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+}
+
+.titolo-attivita-top {
+  background-color: #c8f8f3;
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+  padding: 20px 0;
+  color: #024059;
+}
+
+main.contenuto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  gap: 40px;
+}
+
+.domanda-box {
+  background-color: #c8f8f3;
+  padding: 20px 24px;
+  border-radius: 22px;
+  font-size: 22px;
+  text-align: center;
+  max-width: 600px;
+}
+
+.memory-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 100px);
+  grid-gap: 20px;
+  justify-content: center;
+}
+
+.carta {
+  width: 100px;
+  height: 120px;
+  perspective: 800px;
+  cursor: pointer;
+}
+
+.carta-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.carta.flipped .carta-inner {
+  transform: rotateY(180deg);
+}
+
+.carta-front, .carta-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+  backface-visibility: hidden;
+}
+
+.carta-back {
+  background-color: #f6f9fa;
+}
+
+.carta-front {
+  background-color: #e1f0f4;
+  transform: rotateY(180deg);
+}
+
+.punteggio {
+  font-size: 20px;
+  font-weight: bold;
+  color: #024059;
+  margin-bottom: 20px;
+}
+
+.completato {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.completato.nascosto {
+  display: none;
+}
+
+.jj-vertical {
+  width: 160px;
+  height: 160px;
+  border-radius: 24px;
+  background-color: #a6e6f7;
+  padding: 10px;
+}
+
+.prosegui {
+  background-color: #5cc2df;
+  color: white;
+  font-size: 20px;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.prosegui:hover {
+  background-color: #3fb0c7;
+}

@@ -55,12 +55,27 @@ header {
 }
 
 .balloon {
-  background-color: #c8f8f3;
   padding: 16px 22px;
   border-radius: 22px;
   font-size: 20px;
   text-align: center;
   max-width: 460px;
+  animation: popin 0.5s ease;
+}
+
+@keyframes popin {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.right {
+  background-color: #d0fdf1;
+  color: #024059;
+}
+
+.wrong {
+  background-color: #ffd6d6;
+  color: #8b0000;
 }
 
 .balloon.grande {

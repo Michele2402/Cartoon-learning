@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Report settimanale</title>
+  <link rel="stylesheet" href="../styles/report.css">
+  <script src="../js/home.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="logo" onclick="window.location.href='home.html'">Cartoon Learning</div>
+  <div class="adult-section">
+    <select>
+      <option value="home.html">Home</option>
+      <option value="cronologia.html">Cronologia sessioni</option>
+      <option selected value="report.html">Report settimanale</option>
+      <option value="personalizza.html">Personalizza sessione</option>
+    </select>
+  </div>
+</header>
+
+
+<main>
+  <h2>Report settimanale</h2>
+
+  <div class="report-container">
+    <table>
+      <thead>
+      <tr>
+        <th>Emozioni affrontate</th>
+        <th>Correttezza risposte</th>
+        <th>Partecipazione</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+        <td>😄 Gioia – 2 volte</td>
+        <td>✅ Emozioni corrette: 78%</td>
+        <td>📅 Sessioni: 3 su 3</td>
+      </tr>
+      <tr>
+        <td>😠 Rabbia – 1 volta</td>
+        <td>✅ Comportamenti adeguati: 64%</td>
+        <td>🕒 Tempo medio: 10 min</td>
+      </tr>
+      <tr>
+        <td>😢 Tristezza – 1 volta</td>
+        <td></td>
+        <td>📈 Giorni attivi: 2</td>
+      </tr>
+      <tr>
+        <td>😨 Paura – 0 volte</td>
+        <td></td>
+        <td></td>
+      </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="chart-container">
+    <h3>Andamento correttezza risposte</h3>
+    <div class="chart">
+      <div class="bar gioia" style="height: 78%"><span>78%</span></div>
+      <div class="bar rabbia" style="height: 64%"><span>64%</span></div>
+      <div class="bar tristezza" style="height: 40%"><span>40%</span></div>
+      <div class="bar paura" style="height: 0%"><span>0%</span></div>
+    </div>
+    <div class="chart-labels">
+      <span>Gioia</span>
+      <span>Rabbia</span>
+      <span>Tristezza</span>
+      <span>Paura</span>
+    </div>
+  </div>
+</main>
+</body>
+</html>

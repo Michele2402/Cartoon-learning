@@ -1,22 +1,56 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Bravo!</title>
-  <link rel="stylesheet" href="../styles/feedback.css" />
+  <link rel="stylesheet" href="../styles/feedback.css"/>
 </head>
 <body>
 
-<main class="contenitore">
-  <img src="../img/orsetto-felice.png" alt="JJ orso felice" class="orsetto" />
+<header>
+  <div class="logo" onclick="window.location.href='home.html'">Cartoon Learning</div>
+  <div class="sessione">Sessione #1</div>
+</header>
 
-  <div class="messaggio">
-    🎉 Ottimo lavoro! Hai riconosciuto correttamente l’emozione: <strong>Gioia</strong>!
+<main class="layout-vertical">
+  <img src="../img/JJ-right.png" alt="JJ mascotte felice" class="jj-vertical"/>
+
+  <div class="balloon grande center right" id="feedback-message">
   </div>
 
-  <button class="avanti" onclick="window.location.href='reagisci-situazione.html'">Avanti</button>
+  <button class="prosegui" onclick="vaiAllaPagina()">Avanti</button>
 </main>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const attivita = localStorage.getItem('attivita');
+    const feedbackElement = document.getElementById('feedback-message');
+
+    if (attivita === '1') {
+      feedbackElement.innerHTML = '🎉 Ottimo lavoro! Hai riconosciuto correttamente l\'emozione: <strong>Gioia</strong>!';
+    } else if (attivita === '2') {
+      feedbackElement.innerHTML = '🎉 Complimenti! Hai reagito correttamente alla situazione!';
+    } else {
+      feedbackElement.innerHTML = '    🌟 <strong>Fantastico!</strong> Hai completato tutte le attività di oggi! \n' +
+        '    Sei stato bravissimo e hai imparato tanto. \n' +
+        '    Non vediamo l\'ora di rivederti domani per nuove avventure!';
+    }
+  });
+
+  function vaiAllaPagina() {
+    const attivita = localStorage.getItem('attivita');
+
+    if (attivita === '1') {
+      window.location.href = 'reagisci-situazione.html';
+    } else if (attivita === '2') {
+      window.location.href = 'memory.html';
+    } else if (attivita === '3') {
+      window.location.href = 'home.html';
+    }
+  }
+</script>
+
 
 </body>
 </html>

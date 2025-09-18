@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Spiegazione - Risposta Errata</title>
-  <link rel="stylesheet" href="../styles/feedback.css" />
+  <link rel="stylesheet" href="../styles/feedback.css"/>
 </head>
 <body>
 
@@ -20,13 +20,37 @@
 <main class="layout-vertical">
   <img src="../img/JJ-wrong.png" alt="JJ mascotte triste" class="jj-vertical"/>
 
-  <div class="balloon grande center">
-    Non è corretto! Il personaggio ha appena ricevuto un regalo,<br />
-    quindi con ogni probabilità sta provando <strong>gioia</strong> 😄.
+  <div class="balloon grande center wrong" id="feedback-message">
   </div>
 
-  <button class="prosegui" onclick="window.location.href='attivita2.html'">Avanti</button>
+  <button class="prosegui" onclick="vaiAllaPagina()">Avanti</button>
 </main>
 
 </body>
+
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const attivita = localStorage.getItem('attivita');
+    const feedbackElement = document.getElementById('feedback-message');
+
+    console.log(attivita)
+
+    if (attivita === '1') {
+      feedbackElement.innerHTML = "Non è corretto! Il personaggio ha appena ricevuto un regalo,<br/>" +
+        "quindi con ogni probabilità sta provando <strong>gioia</strong> 😄.";
+    } else {
+      feedbackElement.innerHTML = "💡 Prova a <strong>chiedere gentilmente</strong> di partecipare al gioco! È il modo migliore per farti includere."
+    }
+  });
+
+  function vaiAllaPagina() {
+    const attivita = localStorage.getItem('attivita');
+
+    if (attivita === '1') {
+      window.location.href = 'reagisci-situazione.html';
+    } else {
+      window.location.href = 'memory.html';
+    }
+  }
+</script>
 </html>

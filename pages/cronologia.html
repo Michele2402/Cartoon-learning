@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Cronologia sessioni</title>
+  <link rel="stylesheet" href="../styles/cronologia.css">
+  <script src="../js/home.js"></script>
+</head>
+<body>
+<!-- HEADER -->
+<header>
+  <div class="logo" onclick="window.location.href='home.html'">Cartoon Learning</div>
+  <div class="adult-section">
+    <select>
+      <option value="home.html">Home</option>
+      <option selected value="cronologia.html">Cronologia sessioni</option>
+      <option value="report.html">Report settimanale</option>
+      <option value="personalizza.html">Personalizza sessione</option>
+    </select>
+  </div>
+</header>
+
+<!-- MAIN CONTENT -->
+<main>
+  <h2>Sessioni</h2>
+
+  <div class="search-container">
+    <input type="text" placeholder="Cerca per codice / data">
+  </div>
+
+  <div class="content">
+    <!-- SESSION LIST -->
+    <div class="session-list">
+      <div class="session-item"><span>#26</span><span>19 maggio - 17:20</span></div>
+      <div class="session-item"><span>#25</span><span>19 maggio - 11:00</span></div>
+      <div class="session-item"><span>#24</span><span>17 maggio - 11:00</span></div>
+      <div class="session-item"><span>#23</span><span>16 maggio - 12:40</span></div>
+      <div class="session-item"><span>#22</span><span>13 maggio - 10:10</span></div>
+    </div>
+
+    <!-- SESSION DETAILS -->
+    <div class="session-details hidden">
+      <h3>Dettagli sessione</h3>
+      <table>
+        <thead>
+        <tr>
+          <th>Tipo attività</th>
+          <th>Risposta</th>
+          <th>Tempo</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+          <td>Riconosci l'emozione</td>
+          <td>✔️ Gioia</td>
+          <td>1 min</td>
+        </tr>
+        <tr>
+          <td>Reagisci alla situazione</td>
+          <td>❌ Gridare agli altri</td>
+          <td>1 min</td>
+        </tr>
+        <tr>
+          <td>Memory</td>
+          <td></td>
+          <td>8 min</td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- PAGINATION -->
+  <div class="pagination">
+    <button class="active">1</button>
+    <button>2</button>
+    <button>3</button>
+    <button>4</button>
+    <button>5</button>
+    <button>6</button>
+  </div>
+</main>
+
+<script>
+  // Mostra i dettagli quando si clicca su un item
+  const items = document.querySelectorAll(".session-item");
+  const details = document.querySelector(".session-details");
+
+  items.forEach(item => {
+    item.addEventListener("click", () => {
+      details.classList.remove("hidden");
+    });
+  });
+</script>
+</body>
+</html>
+

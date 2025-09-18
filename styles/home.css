@@ -19,6 +19,7 @@ header {
   font-size: 28px;
   font-weight: bold;
   color: white;
+  cursor: pointer;
 }
 
 .adult-section select {
