@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  font-family: "Comic Sans MS", cursive, sans-serif;
+  background-color: #e8f6fa;
+  color: #024059;
+}
+
+header {
+  background-color: #66c2d7;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: white;
+}
+
+.titolo-attivita {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+main.contenuto {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px;
+  gap: 100px;
+}
+
+.colonna-sinistra, .colonna-destra {
+  width: 40%;
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+
+.colonna-sinistra {
+  background-color: #fef6e4;
+}
+
+.avatar-grande {
+  width: 320px;
+  height: 320px;
+  background-color: #ddd;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.avatar-grande img {
+  width: 100%;
+  height: auto;
+}
+
+.domanda-box {
+  background-color: #c8f8f3;
+  padding: 20px 24px;
+  border-radius: 22px;
+  font-size: 22px;
+  text-align: center;
+  max-width: 400px;
+}
+
+.risposte {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.risposte button {
+  background-color: #f6f9fa;
+  border: none;
+  border-radius: 14px;
+  padding: 16px 20px;
+  font-weight: bold;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.risposte button:hover {
+  background-color: #e1f0f4;
+  transform: scale(1.05);
+}
+
+.titolo-attivita-top {
+  background-color: #c8f8f3;
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+  padding: 20px 0;
+  color: #024059;
+}
+
+.sessione {
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+}

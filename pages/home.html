@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cartoon Learning - Home</title>
+  <link rel="stylesheet" href="../styles/home.css" />
+  <script src="../js/home.js"></script>
+</head>
+<body>
+<header>
+  <div class="logo">Cartoon Learning</div>
+  <div class="adult-section">
+    <select>
+      <option selected disabled>Sezione adulti</option>
+      <option value="cronologia.html">Cronologia sessioni</option>
+      <option value="report.html">Report settimanale</option>
+      <option value="personalizza.html">Personalizza sessione</option>
+    </select>
+  </div>
+</header>
+
+<main class="layout">
+  <div class="colonna-sinistra">
+    <div class="avatar-blocco">
+      <img src="../img/JJ-welcome.png" alt="JJ orso polare" class="jj" />
+      <div class="balloon">Ciao <span id="nome"></span>!</div>
+    </div>
+    <button class="inizia" onclick="vaiAllaPagina('riconosci-emozione.html')">Inizia</button>
+  </div>
+
+  <div class="colonna-destra">
+    <div class="orso-blocco">
+      <div class="balloon grande">
+        Oggi giocherai con 3 attività!<br />
+        Sei pronto?
+      </div>
+    </div>
+    <div class="attivita">
+      <div>Riconosci l’emozione</div>
+      <div>Reagisci alla situazione</div>
+      <div>Memory</div>
+    </div>
+  </div>
+</main>
+
+<script>
+
+</script>
+</body>
+</html>

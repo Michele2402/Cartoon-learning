@@ -1,0 +1,98 @@
+/* Impostazioni generali */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  background: linear-gradient(to bottom, #e6f7ff, #ffffff);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header */
+header {
+  width: 100%;
+  background-color: #88ccff;
+  padding: 1.5rem 0;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  color: #ffffff;
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+}
+
+/* Container principale */
+.container {
+  background-color: #ffffff;
+  border-radius: 30px;
+  padding: 3rem 2rem;
+  margin: 3rem 0;
+  width: 90%;
+  max-width: 800px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* Mascotte */
+.mascotte img {
+  width: 180px;
+  height: auto;
+  border-radius: 50%;
+  border: 4px solid #88ccff;
+  background-color: #f0faff;
+  margin-bottom: 2rem;
+}
+
+/* Messaggio */
+.messaggio {
+  background-color: #dff9fb;
+  border-left: 5px solid #00a8ff;
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 2.5rem;
+  color: #333;
+}
+
+.messaggio .saluto {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Pulsanti */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.btn {
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.3s;
+}
+
+.registrati {
+  background-color: #ffcc70;
+  color: #333;
+}
+
+.accedi {
+  background-color: #70d6ff;
+  color: #333;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}

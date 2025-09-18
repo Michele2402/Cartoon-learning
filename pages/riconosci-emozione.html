@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>1. Riconosci l’emozione</title>
+  <link rel="stylesheet" href="../styles/attivita.css" />
+</head>
+<body>
+
+<header>
+  <div class="logo" onclick="vaiAllaPagina('home.html')">Cartoon Learning</div>
+  <div class="sessione">Sessione #1</div>
+</header>
+
+<div class="titolo-attivita-top">
+  Riconosci l’emozione
+</div>
+
+<main class="contenuto">
+  <div class="colonna-sinistra">
+    <div class="avatar-grande">
+      <img src="../img/regalo.png" alt="Avatar bambino che riceve un regalo" />
+    </div>
+  </div>
+
+  <div class="colonna-destra">
+    <div class="domanda-box">
+      Cosa prova il personaggio in questa situazione?
+    </div>
+    <div class="risposte">
+      <button onclick="vaiAllaPagina('spiegazione.html')">A) Rabbia 😠</button>
+      <button onclick="vaiAllaPagina('congratulazioni.html')">B) Gioia 😄</button>
+      <button onclick="vaiAllaPagina('spiegazione.html')">C) Paura 😨</button>
+      <button onclick="vaiAllaPagina('spiegazione.html')">D) Tristezza 😢</button>
+    </div>
+  </div>
+</main>
+
+<script>
+  function vaiAllaPagina(pagina) {
+    console.log("ciao")
+    console.log(pagina);
+    if (pagina) window.location.href = pagina;
+  }
+</script>
+</body>
+
+</html>
